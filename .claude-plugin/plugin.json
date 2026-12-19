@@ -1,0 +1,29 @@
+{
+  "name": "playwright-php",
+  "description": "Agent skills for Playwright PHP: browser automation and end-to-end tests in PHP with Chromium, Firefox and WebKit. Covers the core library, installation, CI, PHPUnit tests and the Symfony bridge.",
+  "author": {
+    "name": "Simon André",
+    "email": "smn.andre@gmail.com",
+    "url": "https://smnandre.dev"
+  },
+  "homepage": "https://playwright-php.dev",
+  "repository": "https://github.com/playwright-php/skills",
+  "license": "MIT",
+  "keywords": [
+    "playwright",
+    "playwright-php",
+    "php",
+    "browser-automation",
+    "e2e-testing",
+    "testing",
+    "phpunit",
+    "symfony",
+    "chromium",
+    "firefox",
+    "webkit",
+    "headless",
+    "screenshots",
+    "github-actions",
+    "agent-skills"
+  ]
+}

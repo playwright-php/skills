@@ -1,0 +1,16 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+These skills document Playwright PHP, which depends on Playwright, an open-source
+project by Microsoft, available at https://github.com/microsoft/playwright and
+licensed under the Apache License 2.0 (https://github.com/microsoft/playwright/blob/main/LICENSE).
+"Playwright" is a trademark of Microsoft. This project is independent and not
+affiliated with or endorsed by Microsoft.
+
+"Symfony" is a registered trademark of Symfony SAS. Use of the Symfony name is
+subject to the Symfony Trademark and Logo Policy (https://symfony.com/trademark).
+
+LOGO AND IMAGES
+
+The Playwright PHP logo and the images in this repository are
+Copyright (c) 2025-present Simon André. All rights reserved.
+The MIT License of this repository covers only the code and the documentation.

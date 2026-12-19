@@ -1,0 +1,50 @@
+{
+  "name": "playwright-php",
+  "description": "Agent skills for Playwright PHP: browser automation and end-to-end tests in PHP with Chromium, Firefox and WebKit. Covers the core library, installation, CI, PHPUnit tests and the Symfony bridge.",
+  "author": {
+    "name": "Simon André",
+    "url": "https://smnandre.dev"
+  },
+  "homepage": "https://playwright-php.dev",
+  "repository": "https://github.com/playwright-php/skills",
+  "license": "MIT",
+  "keywords": [
+    "playwright",
+    "playwright-php",
+    "php",
+    "browser-automation",
+    "e2e-testing",
+    "testing",
+    "phpunit",
+    "symfony",
+    "chromium",
+    "firefox",
+    "webkit",
+    "headless",
+    "screenshots",
+    "github-actions",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Playwright PHP Skills",
+    "shortDescription": "Browser tests in PHP",
+    "longDescription": "Write browser automation and end-to-end tests in PHP with Playwright PHP: install the library and its browsers, drive Chromium, Firefox and WebKit, write reliable PHPUnit tests, run them in CI, and test Symfony applications in a real browser.",
+    "developerName": "Simon André",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Write a browser test for the signup form of this Symfony app.",
+      "This Playwright PHP test passes locally and times out in CI. Find out why.",
+      "Run these end-to-end tests in GitHub Actions with cached browsers."
+    ],
+    "websiteURL": "https://playwright-php.dev",
+    "privacyPolicyURL": "https://github.com/playwright-php/skills/blob/main/PRIVACY.md",
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png"
+  }
+}

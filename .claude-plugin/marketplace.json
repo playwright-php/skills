@@ -1,0 +1,20 @@
+{
+  "name": "playwright-php",
+  "description": "Agent skills for Playwright PHP: browser automation and end-to-end tests in PHP.",
+  "owner": {
+    "name": "Simon André",
+    "email": "smn.andre@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "playwright-php",
+      "description": "Agent skills for Playwright PHP: browser automation and end-to-end tests in PHP with Chromium, Firefox and WebKit. Covers the core library, installation, CI, PHPUnit tests and the Symfony bridge.",
+      "author": {
+        "name": "Simon André",
+        "email": "smn.andre@gmail.com",
+        "url": "https://smnandre.dev"
+      },
+      "source": "./"
+    }
+  ]
+}
