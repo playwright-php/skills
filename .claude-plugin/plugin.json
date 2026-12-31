@@ -1,6 +1,7 @@
 {
   "name": "playwright-php",
-  "version": "1.7.0",
+  "displayName": "Playwright PHP (by smnandre)",
+  "version": "1.7.1",
   "description": "Agent skills for Playwright PHP: browser automation and end-to-end tests in PHP with Chromium, Firefox and WebKit. Covers the core library, installation, CI, PHPUnit tests and the Symfony bridge.",
   "author": {
     "name": "Simon André",
@@ -10,6 +11,7 @@
   "homepage": "https://playwright-php.dev",
   "repository": "https://github.com/playwright-php/skills",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "playwright",
     "playwright-php",

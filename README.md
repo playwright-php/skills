@@ -1,8 +1,8 @@
 <h1 align="center">
-  <img src="./playwright-php-skills.webp" alt="Playwright PHP Agent Skills">
+  <img src="./playwright-php-skills.webp" alt="Playwright PHP Agent Skills (by smnandre)">
 </h1>
 
-Agent skills for writing browser automation and end-to-end tests in PHP with [Playwright PHP](https://playwright-php.dev).
+Agent skills by [smnandre](https://smnandre.dev) for writing browser automation and end-to-end tests in PHP with [Playwright PHP](https://playwright-php.dev).
 
 Each skill gives your coding agent package-specific guidance, examples and references, loaded only when a request needs them ([Agent Skills](https://agentskills.io/specification) standard).
 

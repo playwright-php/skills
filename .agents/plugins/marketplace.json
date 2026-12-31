@@ -1,7 +1,7 @@
 {
   "name": "playwright-php",
   "interface": {
-    "displayName": "Playwright PHP Skills"
+    "displayName": "Playwright PHP (by smnandre)"
   },
   "plugins": [
     {
