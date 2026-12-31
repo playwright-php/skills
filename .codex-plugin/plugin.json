@@ -1,6 +1,6 @@
 {
   "name": "playwright-php",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "description": "Agent skills for Playwright PHP: browser automation and end-to-end tests in PHP with Chromium, Firefox and WebKit. Covers the core library, installation, CI, PHPUnit tests and the Symfony bridge.",
   "author": {
     "name": "Simon André",
@@ -28,7 +28,7 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Playwright PHP Skills",
+    "displayName": "Playwright PHP (by smnandre)",
     "shortDescription": "Browser tests in PHP",
     "longDescription": "Write browser automation and end-to-end tests in PHP with Playwright PHP: install the library and its browsers, drive Chromium, Firefox and WebKit, write reliable PHPUnit tests, run them in CI, and test Symfony applications in a real browser.",
     "developerName": "Simon André",
